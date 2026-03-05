@@ -1,1 +1,1 @@
-Welcome to the Meshcore-Wio-Tracker-L1-Pro wiki!
+[Check FAQ](https://github.com/sosprz/Meshcore-Wio-Tracker-L1-Pro/wiki/FAQ)
