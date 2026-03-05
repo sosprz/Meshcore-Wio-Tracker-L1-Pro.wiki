@@ -28,5 +28,7 @@ Then also select which contact types are allowed: `users`, `repeaters`, `rooms`,
 
 Important: `Auto add all` alone is not enough. The type filters must be enabled too.
 If you want to add everything automatically, enable `Auto add all` + all type options.
-![IMG_7453](https://github.com/user-attachments/assets/e30fe71f-ccf4-4f1f-a38a-1b3c3cc85d7a)
+
+<img src="https://github.com/user-attachments/assets/e30fe71f-ccf4-4f1f-a38a-1b3c3cc85d7a" width="400" alt="IMG_7453" />
+
 
