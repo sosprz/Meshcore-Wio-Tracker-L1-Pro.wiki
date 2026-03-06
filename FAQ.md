@@ -1,0 +1,34 @@
+# Why I see “..” or “*” when messaging a contact
+
+`..` = outgoing message is not ACKed yet (pending/unconfirmed).
+
+`*` = outgoing message is ACKed (delivery confirmed by recipient ACK).
+So it’s basically delivery status feedback.
+
+# What the Ping/Pong bot does
+
+The Ping/Pong bot listens for the word “ping” in DMs and replies with “pong”.
+In channels it only replies when @mentioned (e.g. @YourNickname ping).
+It also has a rate limit, so it won’t answer every time if you spam it. 
+If you sent “ping” in a channel without mentioning your @YourNickname, it will ignore it.
+
+
+# Shutdown voltage is not used for battery %.
+
+Right now:
+
+Battery % uses a fixed range: 3000 mV = 0%, 4200 mV = 100%.
+System -> Battery -> Shutdown only sets the auto power-off threshold (e.g. 3500 mV).
+So if you set shutdown to 3500 mV, device may shut down around that level, but UI % is still calculated from 3000–4200.
+
+# How to configure Contacts in mobile app
+
+In the mobile app, open Contacts settings and check `Auto add all`.
+Then also select which contact types are allowed: `users`, `repeaters`, `rooms`, `sensors`.
+
+Important: `Auto add all` alone is not enough. The type filters must be enabled too.
+If you want to add everything automatically, enable `Auto add all` + all type options.
+
+<img src="https://github.com/user-attachments/assets/e30fe71f-ccf4-4f1f-a38a-1b3c3cc85d7a" width="400" alt="IMG_7453" />
+
+
