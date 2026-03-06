@@ -31,4 +31,7 @@ If you want to add everything automatically, enable `Auto add all` + all type op
 
 <img src="https://github.com/user-attachments/assets/e30fe71f-ccf4-4f1f-a38a-1b3c3cc85d7a" width="400" alt="IMG_7453" />
 
+# Screen lock and DFU
 
+DFU/bootloader access is separate from UI lock.
+`Screen lock` protects the firmware UI, but it does not block hardware reset/bootloader entry.
