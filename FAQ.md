@@ -35,3 +35,19 @@ If you want to add everything automatically, enable `Auto add all` + all type op
 
 DFU/bootloader access is separate from UI lock.
 `Screen lock` protects the firmware UI, but it does not block hardware reset/bootloader entry.
+
+
+
+# How time sync works: APP vs GPS
+
+There is currently no user setting that selects a permanent time source like `APP` or `GPS`.
+
+What actually happens:
+
+`APP` time means the RTC was set from the app / mesh side, for example by `Set device time` from the companion app or by mesh data that advances the local clock.
+
+`GPS` time means the GPS is currently enabled and has a valid fix, so the Time screen labels it as `GPS`.
+
+Important: the `APP/GPS` text in the Time screen is only a status hint, not a source selector.
+If GPS is ON and valid, the UI shows `GPS`.
+If GPS is OFF or does not currently have a valid fix, the UI shows `APP`.
