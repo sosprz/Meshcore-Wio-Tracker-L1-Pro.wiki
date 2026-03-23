@@ -51,3 +51,9 @@ What actually happens:
 Important: the `APP/GPS` text in the Time screen is only a status hint, not a source selector.
 If GPS is ON and valid, the UI shows `GPS`.
 If GPS is OFF or does not currently have a valid fix, the UI shows `APP`.
+
+
+
+# Why missed messages do not fully sync to the mobile app after reconnect
+
+The companion firmware focuses on lightweight message delivery and reconnect replay within its current constraints, rather than full history sync.
